@@ -13,25 +13,25 @@ public class ScorePrinter {
             int homeworkScore,
             int examScore,
             int homeworkWeight,
-            int examWeight)
+            int examWeight) {
 
-        int totalWeight = homeworkWeight + examWeight
+        int totalWeight = homeworkWeight + examWeight;
 
         // TODO 1:
         // Print the homework score and exam score on one line.
         // Format:
+        System.out.println("Homework Score and Exam Score: " + homeworkScore + " " + examScore);
         // Homework Score and Exam Score: <homeworkScore> <examScore>
 
         // TODO 2:
         // Print the homework weight and exam weight on one line.
         // Format:
+        System.out.println("Homework Weight and Exam Weight: " + homeworkWeight + " " + examWeight);
         // Homework Weight and Exam Weight: <homeworkWeight> <examWeight>
 
-        double homeworkPart =
-                homeworkScore * homeworkWeight / totalWeight;
+        double homeworkPart = (double) homeworkScore * homeworkWeight / totalWeight;
 
-        double examPart =
-                examScore * examWeight / totalWeight;
+        double examPart = (double) examScore * examWeight / totalWeight;
 
         System.out.println("Homework contribution: " + homeworkPart);
         System.out.println("Exam contribution: " + examPart);
@@ -39,6 +39,9 @@ public class ScorePrinter {
         // TODO 3:
         // Print the final score.
         // Format:
+
+
+        System.out.println("Final score: " +(homeworkPart + examPart));
         // Final score: <sum of homeworkPart and examPart>
     }
 }
